@@ -1,1 +1,0 @@
-Schedule, additional info (soon)
