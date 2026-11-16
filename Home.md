@@ -19,7 +19,7 @@ Drawing, visual algorithms, deep time, real time, early computer art, plotters, 
 - [Works](https://flong.com/archive/index.html) of Golan Levin 
 - [Link](https://link.gysin-vanetti.com/) by Andreas Gysin
 - [Works](https://www.eyesofpanda.com/portfolio/) by Licia He
-- [Polargraph)(https://www.binaura.net/polargraph) project at Binaura  
+- [Polargraph](https://www.binaura.net/polargraph) project at Binaura  
 - [Future Meme Device](https://www.binaura.net/future-meme-device) project at Binaura
 
 ## Schedule
