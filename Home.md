@@ -12,6 +12,16 @@ Final projects may take the form of static drawings, series created over extende
 ## Topics
 Drawing, visual algorithms, deep time, real time, early computer art, plotters, drawing machines, cybernetics, Fluxus, instruction-based art, data visualization, programming, image-making, intuitive problem-solving
 
+## Example Projects
+- Robert Murphy: (Plotters and Techniques of Early Computer Art)[https://rcmparis.substack.com/p/the-machines-that-drew-the-future?r=5ongs&utm_medium=ios]
+- Toshiaki Takase: (Generative Art Index)[https://generative-art-index.vercel.app/movement/plotter-art/]
+- Golan Levin: (p5.plot.svg)[https://github.com/golanlevin/p5.plotSvg]
+- (Works)[https://flong.com/archive/index.html] of Golan Levin 
+- (Link)[https://link.gysin-vanetti.com/] by Andreas Gysin
+- (Works)[https://www.eyesofpanda.com/portfolio/] by Licia He
+- (Polargraph)[https://www.binaura.net/polargraph] project at Binaura  
+- (Future Meme Device)[https://www.binaura.net/future-meme-device] project at Binaura
+
 ## Schedule
 - November 16, 2026 — Course introduction and framing the topic
 - November 17, 2026 — Early computer art and the basics of vector graphics
