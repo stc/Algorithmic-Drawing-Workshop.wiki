@@ -21,6 +21,7 @@ Drawing, visual algorithms, deep time, real time, early computer art, plotters, 
 - [Works](https://www.eyesofpanda.com/portfolio/) by Licia He
 - [Polargraph](https://www.binaura.net/polargraph) project at Binaura  
 - [Future Meme Device](https://www.binaura.net/future-meme-device) project at Binaura
+- [Marcel Schwittlick](https://schwittlick.net/)
 
 ## Schedule
 - November 16, 2026 — Course introduction and framing the topic
