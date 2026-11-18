@@ -23,6 +23,9 @@ Drawing, visual algorithms, deep time, real time, early computer art, plotters, 
 - [Future Meme Device](https://www.binaura.net/future-meme-device) project at Binaura
 - [Marcel Schwittlick](https://schwittlick.net/)
 
+## Useful tools to convert / generate easily plottable SVGs
+- [Drawingbots](https://drawingbots.com/tools/)
+
 ## Schedule
 - November 16, 2026 — Course introduction and framing the topic
 - November 17, 2026 — Early computer art and the basics of vector graphics
